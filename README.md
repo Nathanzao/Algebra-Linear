@@ -32,30 +32,11 @@ Os materiais estão disponíveis nos formatos PDF e Xournal++ (`.xopp`).
 
 Cada lista possui arquivos PDF e editáveis em Xournal++.
 
-### Exercício em Python
-
-O arquivo [`Lista 4.py`](Lista%204.py) executa automaticamente dois exercícios:
-
-1. Converte latitudes e longitudes de cidades em vetores tridimensionais a partir da superfície aproximada da Terra.
-2. Compara indicadores econômicos padronizados do Brasil com os de Estados Unidos, China, Alemanha, Japão, França, Reino Unido e Canadá.
-
-No primeiro exercício, são calculados vetores para São Paulo, Nova York, Tóquio, Sydney e Londres. O programa também calcula distâncias euclidianas entre São Paulo e as demais cidades.
-
-No segundo exercício, são utilizados os indicadores de PIB, população, inflação e desemprego. Os dados são padronizados por variável e a distância euclidiana e a matriz de correlação são usadas nas comparações.
-
 ## Tecnologias
 
 - Python;
 - NumPy;
 - `math` da biblioteca padrão.
-
-## Instalação
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install numpy
-```
 
 ## Execução
 
