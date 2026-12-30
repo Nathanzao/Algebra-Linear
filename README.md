@@ -29,7 +29,6 @@ Os materiais estão disponíveis nos formatos PDF e Xournal++ (`.xopp`).
 - [Lista 5](Listas%20Te%C3%B3ricas/Lista%205%20(Muito%20Incompleta))
 - [Lista 6](Listas%20Te%C3%B3ricas/Lista%206)
 - [Lista 7](Listas%20Te%C3%B3ricas/Lista%207)
-- [Resolução da P1](<Listas Teóricas/Resolução p1.pdf>)
 
 Cada lista possui arquivos PDF e editáveis em Xournal++.
 
